@@ -1,6 +1,6 @@
 Welcome to the _X_L-VE-_11.1_ wiki!
 ## _X_
-### 日常世界（The Ordinary World）
+### [日常世界（The-Ordinary-World）](https://github.com/xxjjisai/_X_L-VE-_11.1_/wiki/日常世界（The-Ordinary-World）)
 ### 冒险的召唤（Call to Adventure）
 ### 拒绝冒险（Refusal of the Call）
 ### 导师出现（Meeting With the Mentor）
